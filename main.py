@@ -77,14 +77,15 @@ class Calculator(QMainWindow):
         self.number.setObjectName("number")
         self.number.setStyleSheet("#number {backgroud-color: gray;}")
 
-        self.number.clicked.connect(self.show())
+        self.number.clicked.connect(self.show1)
 
         return self.number
 
-    def show(self) -> str:
-        mostra = self.number.getText()
-        return mostra
+    def show1(self):
+        mostra = self.number.text()
+        print(mostra)
         
+
 app = QApplication(sys.argv)
 window = Calculator()
 window.show()
